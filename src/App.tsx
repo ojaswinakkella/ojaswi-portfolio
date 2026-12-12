@@ -10,6 +10,7 @@ import {
   BookOpen, Sparkles, User, FileText, ChevronRight, Layers, Coffee, ShieldCheck,
   Github, Linkedin, PhoneCall, ArrowUpRight
 } from 'lucide-react';
+import profileImg from './assets/images/ojaswi_profile.png';
 
 export default function App() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
@@ -266,7 +267,7 @@ export default function App() {
                 </div>
                 <div className="relative aspect-square rounded-2xl overflow-hidden bg-slate-950">
                   <img
-                    src="/assets/aistudio/file_00000000758c82079b9e523e7044915c_2a1ae589.png"
+                    src={profileImg}
                     alt="Ojaswi Nakkella"
                     className="w-full h-full object-cover object-top transform hover:scale-105 transition-transform duration-700"
                     referrerPolicy="no-referrer"
@@ -331,7 +332,7 @@ export default function App() {
               <div className="space-y-4">
                 <div className="aspect-[4/3] rounded-xl overflow-hidden border border-slate-700 shadow-md">
                   <img
-                    src="/assets/aistudio/file_00000000758c82079b9e523e7044915c_2a1ae589.png"
+                    src={profileImg}
                     alt="Ojaswi Nakkella Portrait"
                     className="w-full h-full object-cover object-top"
                     referrerPolicy="no-referrer"
